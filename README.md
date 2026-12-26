@@ -10,7 +10,7 @@ brew install --cask uncrooked/tap/uncrooked
 
 **What it costs**: the first 10 recordings are free, after that it is [a subscription](https://uncrooked.app/buy?from=homebrew).
 
-**To begin**: `open -a Uncrooked`. It shows you the rest, and it keeps itself up to date.
+**To begin**: `open /Applications/Uncrooked.app`. It shows you the rest, and it keeps itself up to date.
 
 **To remove it**: choose "Take everything out" in its menu, then `brew uninstall --cask uncrooked`.
 

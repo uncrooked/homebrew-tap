@@ -28,7 +28,7 @@ cask "uncrooked" do
   ]
 
   caveats <<~EOS
-    To begin:  open -a Uncrooked
+    To begin:  open "#{appdir}/Uncrooked.app"
     10 recordings are free, then it is US$15 a month or US$99 a year.
 
     It joins Claude Code, Codex and Cursor when you say so. To take it out of them
