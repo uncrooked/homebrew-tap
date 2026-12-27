@@ -1,6 +1,6 @@
 cask "uncrooked" do
-  version "1.0.1,518020"
-  sha256 "f6ee2cf7621f1b782911e30579c68d6d7335a74fd1237aa2511c659fb369c437"
+  version "1.0.2,518612"
+  sha256 "722cfd5bf954688831d9b5d1907963b12ba120d3ec795a0ea86a0c5a63f7ddd2"
 
   url "https://uncrooked.app/updates/Uncrooked-#{version.csv.first}-#{version.csv.second}.zip"
   name "Uncrooked"

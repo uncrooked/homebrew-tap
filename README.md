@@ -4,9 +4,9 @@
 brew install --cask uncrooked/tap/uncrooked
 ```
 
-[Uncrooked](https://uncrooked.app/?from=homebrew) is a Mac app for people who build web pages with Claude Code or Codex. Point at what's wrong on your page in Chrome and say it: your words land in the chat that is building it, each thing with its place in the code. What you say is written down on your own Mac.
+[Uncrooked](https://uncrooked.app/?from=homebrew) is a Mac app for people who build web pages with Claude Code or Codex. Point at what's wrong on your page in your own browser and say it: your words land in the chat that is building it, each thing with its place in the code. What you say is written down on your own Mac.
 
-**It needs** a Mac with Apple silicon, macOS 15 or later, and Chrome. In Cursor you paste the note yourself.
+**It needs** a Mac with Apple silicon, macOS 15 or later, and Chrome, Safari, Edge, Brave or Vivaldi. In Cursor you paste the note yourself.
 
 **What it costs**: the first 10 recordings are free, after that it is [a subscription](https://uncrooked.app/buy?from=homebrew).
 
